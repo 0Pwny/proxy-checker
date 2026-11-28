@@ -217540,5 +217540,31 @@
       "http",
       "https"
     ]
+  },
+  {
+    "proxy": "192.220.34.66:443",
+    "country": "United States",
+    "country_code": "US",
+    "isp": "NTT America, Inc.",
+    "is_mobile": false,
+    "is_proxy": false,
+    "is_hosting": false,
+    "supports": [
+      "http",
+      "https"
+    ]
+  },
+  {
+    "proxy": "170.78.208.28:999",
+    "country": null,
+    "country_code": null,
+    "isp": null,
+    "is_mobile": null,
+    "is_proxy": null,
+    "is_hosting": null,
+    "supports": [
+      "http",
+      "https"
+    ]
   }
 ]

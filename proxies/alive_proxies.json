@@ -217826,5 +217826,18 @@
       "http",
       "https"
     ]
+  },
+  {
+    "proxy": "31.77.18.217:10000",
+    "country": "Sweden",
+    "country_code": "SE",
+    "isp": "Play2go - Fzco",
+    "is_mobile": false,
+    "is_proxy": false,
+    "is_hosting": true,
+    "supports": [
+      "http",
+      "https"
+    ]
   }
 ]

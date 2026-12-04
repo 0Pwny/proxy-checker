@@ -217878,5 +217878,44 @@
       "http",
       "https"
     ]
+  },
+  {
+    "proxy": "8.208.113.220:3128",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "isp": "Alibaba.com Singapore E-Commerce Private Limited",
+    "is_mobile": false,
+    "is_proxy": true,
+    "is_hosting": true,
+    "supports": [
+      "http",
+      "https"
+    ]
+  },
+  {
+    "proxy": "34.69.84.111:443",
+    "country": "United States",
+    "country_code": "US",
+    "isp": "Google LLC",
+    "is_mobile": false,
+    "is_proxy": true,
+    "is_hosting": true,
+    "supports": [
+      "http",
+      "https"
+    ]
+  },
+  {
+    "proxy": "222.167.236.73:8080",
+    "country": "Turkey",
+    "country_code": "TR",
+    "isp": "High Speed For Internet Services L.L.C",
+    "is_mobile": false,
+    "is_proxy": true,
+    "is_hosting": false,
+    "supports": [
+      "http",
+      "https"
+    ]
   }
 ]

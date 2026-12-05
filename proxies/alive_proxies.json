@@ -217969,5 +217969,31 @@
       "http",
       "https"
     ]
+  },
+  {
+    "proxy": "108.170.31.121:3128",
+    "country": "United States",
+    "country_code": "US",
+    "isp": "Secured Servers LLC",
+    "is_mobile": false,
+    "is_proxy": false,
+    "is_hosting": true,
+    "supports": [
+      "http",
+      "https"
+    ]
+  },
+  {
+    "proxy": "47.254.46.40:3128",
+    "country": "United States",
+    "country_code": "US",
+    "isp": "Alibaba Cloud LLC",
+    "is_mobile": false,
+    "is_proxy": false,
+    "is_hosting": true,
+    "supports": [
+      "http",
+      "https"
+    ]
   }
 ]

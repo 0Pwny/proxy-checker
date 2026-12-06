@@ -218047,5 +218047,57 @@
       "http",
       "https"
     ]
+  },
+  {
+    "proxy": "181.174.115.9:1994",
+    "country": null,
+    "country_code": null,
+    "isp": null,
+    "is_mobile": null,
+    "is_proxy": null,
+    "is_hosting": null,
+    "supports": [
+      "http",
+      "https"
+    ]
+  },
+  {
+    "proxy": "143.255.87.206:999",
+    "country": "Venezuela",
+    "country_code": "VE",
+    "isp": "Viginet C.A",
+    "is_mobile": false,
+    "is_proxy": true,
+    "is_hosting": false,
+    "supports": [
+      "http",
+      "https"
+    ]
+  },
+  {
+    "proxy": "38.172.130.248:999",
+    "country": null,
+    "country_code": null,
+    "isp": null,
+    "is_mobile": null,
+    "is_proxy": null,
+    "is_hosting": null,
+    "supports": [
+      "http",
+      "https"
+    ]
+  },
+  {
+    "proxy": "45.153.165.86:999",
+    "country": "Dominican Republic",
+    "country_code": "DO",
+    "isp": "Silkglobal Dominicana SRL",
+    "is_mobile": false,
+    "is_proxy": true,
+    "is_hosting": true,
+    "supports": [
+      "http",
+      "https"
+    ]
   }
 ]

@@ -218034,5 +218034,18 @@
       "http",
       "https"
     ]
+  },
+  {
+    "proxy": "94.183.188.227:3128",
+    "country": "France",
+    "country_code": "FR",
+    "isp": "CGI GLOBAL LIMITED",
+    "is_mobile": false,
+    "is_proxy": true,
+    "is_hosting": true,
+    "supports": [
+      "http",
+      "https"
+    ]
   }
 ]

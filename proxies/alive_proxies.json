@@ -221661,5 +221661,18 @@
       "http",
       "https"
     ]
+  },
+  {
+    "proxy": "217.154.195.87:8888",
+    "country": "Germany",
+    "country_code": "DE",
+    "isp": "IONOS SE",
+    "is_mobile": false,
+    "is_proxy": true,
+    "is_hosting": true,
+    "supports": [
+      "http",
+      "https"
+    ]
   }
 ]

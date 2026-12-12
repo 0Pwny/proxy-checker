@@ -221700,5 +221700,18 @@
       "http",
       "https"
     ]
+  },
+  {
+    "proxy": "159.195.246.123:3128",
+    "country": "Austria",
+    "country_code": "AT",
+    "isp": "netcup GmbH",
+    "is_mobile": false,
+    "is_proxy": false,
+    "is_hosting": true,
+    "supports": [
+      "http",
+      "https"
+    ]
   }
 ]

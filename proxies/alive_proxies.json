@@ -221713,5 +221713,31 @@
       "http",
       "https"
     ]
+  },
+  {
+    "proxy": "104.238.176.200:10808",
+    "country": "Germany",
+    "country_code": "DE",
+    "isp": "The Constant Company",
+    "is_mobile": false,
+    "is_proxy": false,
+    "is_hosting": true,
+    "supports": [
+      "http",
+      "https"
+    ]
+  },
+  {
+    "proxy": "165.227.21.81:10000",
+    "country": "United States",
+    "country_code": "US",
+    "isp": "DigitalOcean, LLC",
+    "is_mobile": false,
+    "is_proxy": false,
+    "is_hosting": true,
+    "supports": [
+      "http",
+      "https"
+    ]
   }
 ]

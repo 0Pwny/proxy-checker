@@ -221856,5 +221856,18 @@
       "http",
       "https"
     ]
+  },
+  {
+    "proxy": "38.158.83.193:999",
+    "country": "Peru",
+    "country_code": "PE",
+    "isp": "Fiberred SAC",
+    "is_mobile": false,
+    "is_proxy": true,
+    "is_hosting": false,
+    "supports": [
+      "http",
+      "https"
+    ]
   }
 ]

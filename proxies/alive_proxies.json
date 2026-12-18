@@ -221921,5 +221921,83 @@
       "http",
       "https"
     ]
+  },
+  {
+    "proxy": "38.65.94.174:3128",
+    "country": "United States",
+    "country_code": "US",
+    "isp": "Easy Link LLC",
+    "is_mobile": false,
+    "is_proxy": true,
+    "is_hosting": false,
+    "supports": [
+      "http",
+      "https"
+    ]
+  },
+  {
+    "proxy": "38.121.212.134:999",
+    "country": "Venezuela",
+    "country_code": "VE",
+    "isp": "Cogent Communications",
+    "is_mobile": false,
+    "is_proxy": true,
+    "is_hosting": false,
+    "supports": [
+      "http",
+      "https"
+    ]
+  },
+  {
+    "proxy": "46.70.177.161:8080",
+    "country": "United States",
+    "country_code": "US",
+    "isp": "Hosted Backbone",
+    "is_mobile": false,
+    "is_proxy": false,
+    "is_hosting": true,
+    "supports": [
+      "http",
+      "https"
+    ]
+  },
+  {
+    "proxy": "204.13.153.61:8080",
+    "country": "United States",
+    "country_code": "US",
+    "isp": "Multacom Corporation",
+    "is_mobile": false,
+    "is_proxy": false,
+    "is_hosting": true,
+    "supports": [
+      "http",
+      "https"
+    ]
+  },
+  {
+    "proxy": "204.13.153.61:80",
+    "country": "United States",
+    "country_code": "US",
+    "isp": "Multacom Corporation",
+    "is_mobile": false,
+    "is_proxy": false,
+    "is_hosting": true,
+    "supports": [
+      "http",
+      "https"
+    ]
+  },
+  {
+    "proxy": "204.13.153.61:443",
+    "country": "United States",
+    "country_code": "US",
+    "isp": "Multacom Corporation",
+    "is_mobile": false,
+    "is_proxy": false,
+    "is_hosting": true,
+    "supports": [
+      "http",
+      "https"
+    ]
   }
 ]

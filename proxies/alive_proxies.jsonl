@@ -17090,3 +17090,6 @@
 {"proxy": "37.1.193.26:3128", "country": "Germany", "country_code": "DE", "isp": "Leaseweb Deutschland GmbH", "is_mobile": false, "is_proxy": true, "is_hosting": true, "supports": ["http", "https"]}
 {"proxy": "146.59.14.197:8118", "country": null, "country_code": null, "isp": null, "is_mobile": null, "is_proxy": null, "is_hosting": null, "supports": ["http", "https"]}
 {"proxy": "50.114.206.63:20003", "country": "United States", "country_code": "US", "isp": "LINVEO, LLC", "is_mobile": false, "is_proxy": false, "is_hosting": true, "supports": ["http", "https"]}
+{"proxy": "4.227.234.133:80", "country": "United States", "country_code": "US", "isp": "Microsoft Corporation", "is_mobile": false, "is_proxy": false, "is_hosting": true, "supports": ["http", "https"]}
+{"proxy": "94.183.188.227:8081", "country": "France", "country_code": "FR", "isp": "CGI GLOBAL LIMITED", "is_mobile": false, "is_proxy": true, "is_hosting": true, "supports": ["http", "https"]}
+{"proxy": "161.22.34.57:999", "country": null, "country_code": null, "isp": null, "is_mobile": null, "is_proxy": null, "is_hosting": null, "supports": ["http", "https"]}

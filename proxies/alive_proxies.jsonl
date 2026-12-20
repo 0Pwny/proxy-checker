@@ -17098,3 +17098,5 @@
 {"proxy": "161.22.33.35:999", "country": "Venezuela", "country_code": "VE", "isp": "THUNDERNET, C.A", "is_mobile": false, "is_proxy": false, "is_hosting": false, "supports": ["http", "https"]}
 {"proxy": "94.26.90.129:3128", "country": "Germany", "country_code": "DE", "isp": "Dedik Services Limited", "is_mobile": false, "is_proxy": true, "is_hosting": false, "supports": ["http", "https"]}
 {"proxy": "179.1.151.25:3128", "country": null, "country_code": null, "isp": null, "is_mobile": null, "is_proxy": null, "is_hosting": null, "supports": ["http", "https"]}
+{"proxy": "176.88.191.237:8080", "country": null, "country_code": null, "isp": null, "is_mobile": null, "is_proxy": null, "is_hosting": null, "supports": ["http", "https"]}
+{"proxy": "192.92.193.18:999", "country": "Puerto Rico", "country_code": "PR", "isp": "Boom NET", "is_mobile": false, "is_proxy": true, "is_hosting": false, "supports": ["http", "https"]}

@@ -17101,3 +17101,4 @@
 {"proxy": "176.88.191.237:8080", "country": null, "country_code": null, "isp": null, "is_mobile": null, "is_proxy": null, "is_hosting": null, "supports": ["http", "https"]}
 {"proxy": "192.92.193.18:999", "country": "Puerto Rico", "country_code": "PR", "isp": "Boom NET", "is_mobile": false, "is_proxy": true, "is_hosting": false, "supports": ["http", "https"]}
 {"proxy": "179.48.80.9:8085", "country": null, "country_code": null, "isp": null, "is_mobile": null, "is_proxy": null, "is_hosting": null, "supports": ["http", "https"]}
+{"proxy": "38.43.88.123:999", "country": "Mexico", "country_code": "MX", "isp": "Gotv S De RL De CV", "is_mobile": false, "is_proxy": false, "is_hosting": false, "supports": ["http", "https"]}

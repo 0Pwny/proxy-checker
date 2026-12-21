@@ -222402,5 +222402,18 @@
       "http",
       "https"
     ]
+  },
+  {
+    "proxy": "91.199.147.224:3128",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "isp": "SmartApe OU",
+    "is_mobile": false,
+    "is_proxy": true,
+    "is_hosting": true,
+    "supports": [
+      "http",
+      "https"
+    ]
   }
 ]

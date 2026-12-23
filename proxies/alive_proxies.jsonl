@@ -17121,3 +17121,8 @@
 {"proxy": "148.244.84.40:3128", "country": "Mexico", "country_code": "MX", "isp": "Alestra, S. de R.L. de C.V.", "is_mobile": false, "is_proxy": false, "is_hosting": false, "supports": ["http", "https"]}
 {"proxy": "74.91.31.148:3128", "country": "United States", "country_code": "US", "isp": "Nocix, LLC", "is_mobile": false, "is_proxy": false, "is_hosting": true, "supports": ["http", "https"]}
 {"proxy": "199.21.78.38:3128", "country": "United States", "country_code": "US", "isp": "Internap Holding LLC", "is_mobile": false, "is_proxy": false, "is_hosting": true, "supports": ["http", "https"]}
+{"proxy": "200.94.24.131:999", "country": "Mexico", "country_code": "MX", "isp": "Alestra, S. de R.L. de C.V.", "is_mobile": false, "is_proxy": false, "is_hosting": false, "supports": ["http", "https"]}
+{"proxy": "192.3.225.24:8080", "country": "United States", "country_code": "US", "isp": "HostPapa", "is_mobile": false, "is_proxy": false, "is_hosting": true, "supports": ["http", "https"]}
+{"proxy": "38.58.66.167:999", "country": null, "country_code": null, "isp": null, "is_mobile": null, "is_proxy": null, "is_hosting": null, "supports": ["http", "https"]}
+{"proxy": "154.88.189.130:999", "country": "Dominican Republic", "country_code": "DO", "isp": "Telemarch S.R.L", "is_mobile": false, "is_proxy": false, "is_hosting": false, "supports": ["http", "https"]}
+{"proxy": "199.21.78.35:3128", "country": "United States", "country_code": "US", "isp": "Internap Holding LLC", "is_mobile": false, "is_proxy": false, "is_hosting": true, "supports": ["http", "https"]}

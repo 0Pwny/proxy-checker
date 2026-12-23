@@ -17128,3 +17128,9 @@
 {"proxy": "199.21.78.35:3128", "country": "United States", "country_code": "US", "isp": "Internap Holding LLC", "is_mobile": false, "is_proxy": false, "is_hosting": true, "supports": ["http", "https"]}
 {"proxy": "51.225.147.85:80", "country": "Germany", "country_code": "DE", "isp": "Amazon Data Services European Sovereign Cloud GmbH", "is_mobile": false, "is_proxy": false, "is_hosting": true, "supports": ["http", "https"]}
 {"proxy": "129.146.187.63:3128", "country": "United States", "country_code": "US", "isp": "Oracle Corporation", "is_mobile": false, "is_proxy": false, "is_hosting": true, "supports": ["http", "https"]}
+{"proxy": "189.213.106.122:999", "country": "Mexico", "country_code": "MX", "isp": "Axtel, S.A.B. de C.V.", "is_mobile": false, "is_proxy": false, "is_hosting": false, "supports": ["http", "https"]}
+{"proxy": "212.252.73.30:8080", "country": "Türkiye", "country_code": "TR", "isp": "Superonline Iletisim Hizmetleri A.S.", "is_mobile": false, "is_proxy": true, "is_hosting": false, "supports": ["http", "https"]}
+{"proxy": "176.37.21.46:41890", "country": null, "country_code": null, "isp": null, "is_mobile": null, "is_proxy": null, "is_hosting": null, "supports": ["http", "https"]}
+{"proxy": "216.28.154.10:999", "country": "Colombia", "country_code": "CO", "isp": "Cogent Communications", "is_mobile": false, "is_proxy": true, "is_hosting": false, "supports": ["http", "https"]}
+{"proxy": "149.86.132.164:8085", "country": "Türkiye", "country_code": "TR", "isp": "Gibirnet Iletisim Hizmetleri Sanayi VE Ticaret Limited Sirketi", "is_mobile": false, "is_proxy": false, "is_hosting": false, "supports": ["http", "https"]}
+{"proxy": "51.225.147.85:443", "country": "Germany", "country_code": "DE", "isp": "Amazon Data Services European Sovereign Cloud GmbH", "is_mobile": false, "is_proxy": false, "is_hosting": true, "supports": ["http", "https"]}

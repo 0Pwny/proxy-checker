@@ -223195,5 +223195,31 @@
       "http",
       "https"
     ]
+  },
+  {
+    "proxy": "45.79.92.14:8080",
+    "country": "United States",
+    "country_code": "US",
+    "isp": "Akamai Technologies, Inc.",
+    "is_mobile": false,
+    "is_proxy": false,
+    "is_hosting": true,
+    "supports": [
+      "http",
+      "https"
+    ]
+  },
+  {
+    "proxy": "43.110.43.243:3128",
+    "country": "United States",
+    "country_code": "US",
+    "isp": "Alibaba (US) Technology Co., Ltd.",
+    "is_mobile": false,
+    "is_proxy": false,
+    "is_hosting": true,
+    "supports": [
+      "http",
+      "https"
+    ]
   }
 ]

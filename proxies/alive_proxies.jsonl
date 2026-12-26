@@ -17178,3 +17178,6 @@
 {"proxy": "79.164.29.51:10808", "country": "The Netherlands", "country_code": "NL", "isp": "UAB Cherry Servers", "is_mobile": false, "is_proxy": true, "is_hosting": true, "supports": ["http", "https"]}
 {"proxy": "172.238.103.245:3128", "country": null, "country_code": null, "isp": null, "is_mobile": null, "is_proxy": null, "is_hosting": null, "supports": ["http", "https"]}
 {"proxy": "34.213.43.148:3128", "country": "United States", "country_code": "US", "isp": "Amazon.com, Inc.", "is_mobile": false, "is_proxy": false, "is_hosting": true, "supports": ["http", "https"]}
+{"proxy": "31.58.171.182:3128", "country": "Latvia", "country_code": "LV", "isp": "CGI GLOBAL LIMITED", "is_mobile": false, "is_proxy": false, "is_hosting": true, "supports": ["http", "https"]}
+{"proxy": "45.234.61.197:999", "country": null, "country_code": null, "isp": null, "is_mobile": null, "is_proxy": null, "is_hosting": null, "supports": ["http", "https"]}
+{"proxy": "107.189.11.28:8443", "country": "Luxembourg", "country_code": "LU", "isp": "FranTech Solutions", "is_mobile": false, "is_proxy": true, "is_hosting": true, "supports": ["http", "https"]}

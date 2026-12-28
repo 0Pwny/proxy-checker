@@ -223468,5 +223468,31 @@
       "http",
       "https"
     ]
+  },
+  {
+    "proxy": "87.76.211.186:1080",
+    "country": "France",
+    "country_code": "FR",
+    "isp": "Wedeploy SAS",
+    "is_mobile": false,
+    "is_proxy": false,
+    "is_hosting": false,
+    "supports": [
+      "http",
+      "https"
+    ]
+  },
+  {
+    "proxy": "54.71.200.78:3128",
+    "country": "United States",
+    "country_code": "US",
+    "isp": "Amazon.com, Inc.",
+    "is_mobile": false,
+    "is_proxy": false,
+    "is_hosting": true,
+    "supports": [
+      "http",
+      "https"
+    ]
   }
 ]

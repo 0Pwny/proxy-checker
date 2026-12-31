@@ -17206,3 +17206,5 @@
 {"proxy": "181.224.175.224:999", "country": null, "country_code": null, "isp": null, "is_mobile": null, "is_proxy": null, "is_hosting": null, "supports": ["http", "https"]}
 {"proxy": "167.99.3.26:5124", "country": null, "country_code": null, "isp": null, "is_mobile": null, "is_proxy": null, "is_hosting": null, "supports": ["http", "https"]}
 {"proxy": "35.88.253.87:3128", "country": "United States", "country_code": "US", "isp": "Amazon.com, Inc.", "is_mobile": false, "is_proxy": false, "is_hosting": true, "supports": ["http", "https"]}
+{"proxy": "185.28.119.138:443", "country": "United States", "country_code": "US", "isp": "BlueVPS OU", "is_mobile": false, "is_proxy": false, "is_hosting": true, "supports": ["http", "https"]}
+{"proxy": "152.231.30.8:999", "country": "Colombia", "country_code": "CO", "isp": "IFX Networks Argentina S.R.L", "is_mobile": false, "is_proxy": false, "is_hosting": false, "supports": ["http", "https"]}

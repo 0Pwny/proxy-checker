@@ -223910,5 +223910,18 @@
       "http",
       "https"
     ]
+  },
+  {
+    "proxy": "185.207.128.237:3129",
+    "country": "Georgia",
+    "country_code": "GE",
+    "isp": "New Georgia LLC",
+    "is_mobile": false,
+    "is_proxy": true,
+    "is_hosting": false,
+    "supports": [
+      "http",
+      "https"
+    ]
   }
 ]
